@@ -1,0 +1,10 @@
+# Feature Branch
+
+This file was created on the feature branch to demonstrate branching in Git.
+
+## What this shows:
+- How to create a branch
+- How to make changes on a branch
+- How to switch between branches
+
+Git branching is powerful for experimentation!
